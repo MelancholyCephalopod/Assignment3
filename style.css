@@ -1,0 +1,232 @@
+    
+    :root {
+        --main-radius: 5px;
+        --main-padding: 10px;
+        --blue: rgb(81, 113, 165)
+        --platinum: rgb(215, 217, 215)
+        --black: #000000
+    }
+    #container {
+        height: 100vh;
+        width: 100vw;
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 0.01fr 0.1fr 0.4fr 0.3fr .1fr;
+
+        grid-template-areas:    
+            "nav nav nav nav nav"
+            "profile about about projects projects"
+            "profile about about projects projects"
+            "blog blog blog experience experience"
+            "footer footer footer footer footer"
+        ;
+    }
+
+    @media only screen and (max-width: 800px) {
+        #container {
+            grid-template-columns: 1fr;
+            grid-template-rows: .1fr .3fr .3fr .2fr .3fr .3fr .3fr .3fr .3fr;
+            grid-template-areas:
+                "nav"
+                "profile"
+                "about"
+                "projects"
+                "education"
+                "blog"
+                "experience"
+                "email"
+                "socials-section"
+            ;
+        }
+        
+    }
+    
+    body {
+        background-color: rgb(81, 113, 165) ;
+        display: grid;
+        font-family: "Times New Roman", serif;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .nav a {
+        font-size: 20px;
+        color: rgb(215, 217, 215);
+        text-decoration: none;
+        border-right: 1px solid rgb(215, 217, 215);
+        padding-right: 10px;
+    }
+
+    .nav {
+        text-indent: 5px;
+        background-color: black;
+        grid-area: nav;
+    }
+
+    .myImage {
+        width: 50%;
+        padding: 5px;
+    }
+
+    .socials {
+        border-radius: 50%;
+        width: 4%;
+        padding: 1%;
+    }
+    
+    .projectImage {
+        margin: 2%;
+        width: 30%;
+    }
+
+    .Projectsbox {
+        border: 1px solid black;
+        grid-area: projects;
+        border: collapse;;
+    }
+
+    .projects {
+        text-align: left;
+        flex-direction: row;
+        display: flex;
+        height: 80%;
+    }
+    .project1, .project2, .project3 {
+        border: collapse;
+        border-right: 1px solid black;
+        text-align: inside;
+    }
+
+    .projectImage {
+        border: 1px solid black;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+        border-collapse: collapse;
+    }
+
+    .ProfileEducation{
+        border: 1px solid black;
+        grid-area: profile;
+    }
+    
+     .Profile {
+        border: 1px solid black;
+        text-align: center;
+
+     }
+     .Profile p {
+        text-align: center;
+        font-size: 20px;
+        margin-top: 0.5%;
+     }
+
+    .Aboutbox {
+        grid-area: about;
+        border: 1px solid black;
+    }
+    .Aboutbox h1 {
+        border-bottom: 1px solid black;
+        margin-top: .5%;
+    }
+    .blog {
+        border: 1px solid black;
+        grid-area: blog;
+        text-indent: 1%;
+    }
+    .blog h1{
+        overflow: scroll;
+    }
+    .blog p {
+        text-align: left;
+        padding: 5px;
+    }
+    .experience {
+        border: 1px solid black;
+        grid-area: experience;
+    }
+
+
+
+    
+    .Educationbox {
+        grid-area: education;
+    }
+    .Educationbox h1 {
+        border-bottom: 1px solid black;
+        margin-top: .5%;
+    }
+
+    
+
+    /* Headers */
+    h1 {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 20px;
+    }
+
+    h3 {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .blog h1 {
+        font-size: relative;
+        text-decoration: none;
+        text-align: left;
+        text-indent: 1%;
+        width: 7%;
+        border-right: 3px solid black;
+        margin-top: 0%;
+        border-bottom: 3px solid black;
+    }
+    .Projectsbox h1 {
+        font-size: relative;
+        border-bottom: 1px solid black;
+        text-align: center;
+        margin-top: .5%;
+    }
+    .projects ul {
+        border-top: 1px solid black;
+    }
+    .footer {
+        grid-area: footer;
+        
+    }
+
+    .email {
+        background-color: black;
+        color: rgb(215, 217, 215);
+        font-size: large;
+        text-align: left;
+        padding: 5px;
+        border: 1px solid black;
+        grid-area: email;
+        font-size: 25px;
+    }
+
+    .email p {
+        text-align: left;
+        margin: auto;
+    }
+    .socials-section {
+        border: 1px solid black;
+        grid-area: socials-section;
+        text-align: center;
+        justify-content: flex-end;
+        display: flex;
+        gap: 5px;
+        padding-right: 2%;
+        background-color: black;
+        color: rgb(215, 217, 215);
+        font-size: 25px; 
+    }
+
+
+
+
